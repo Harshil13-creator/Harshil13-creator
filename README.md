@@ -14,6 +14,11 @@ eSewa's payment gateway (the one most Nepali fintech and e-commerce products run
 signature generation, payment form construction, and server-side transaction verification —
 the three things most integrations get wrong by copy-pasting from outdated blog posts.
 
+**[remittance-dependency-nepal](https://github.com/Harshil13-creator/remittance-dependency-nepal)** —
+pulls live World Bank data to compare Nepal's remittance dependency against peer labor-exporting
+economies. Finding: remittances equal 32.3% of Nepal's GDP, roughly 3-4x Philippines, Bangladesh,
+Sri Lanka, and India — with a scenario model for what a Gulf labor-market slowdown would cost.
+
 ## Background
 
 - Python, SQL, and Excel for the data-analysis side of things; React/Next.js/Node for the build side
