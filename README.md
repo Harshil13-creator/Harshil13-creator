@@ -1,15 +1,15 @@
 # Harshil Mohpal
 
-Two projects below have nothing in common except the same complaint: somebody said something
-confidently and nobody checked the math. "Nepal depends on remittances," sure, but compared to
-what? Turns out 32.3% of GDP, 3-4x Bangladesh or India, and almost nobody citing that number
-has actually run a Gulf-slowdown scenario against it. "Just copy the eSewa integration from
-that one blog post," sure, until you hit the three signature bugs everyone hits, because
-nobody had written a typed library that just handles it properly.
+Two projects below, same complaint: somebody said something confidently and nobody checked the
+math. "Nepal depends on remittances." Compared to what? 32.3% of GDP, 3-4x Bangladesh or
+India, and nobody citing that number had run a Gulf-slowdown scenario against it. "Just copy
+the eSewa integration from a blog post." Until you hit the same three signature failures
+every unofficial client hits, because nobody had bothered to write one that's actually typed
+and tested.
 
-I run a 3-person software agency in far-western Nepal (Inara Tech) between an actual gap year
-and a data analyst role at a savings cooperative. This page is the stuff I built when a claim
-or a workflow annoyed me enough to not let it go.
+I run a 3-person software agency in far-western Nepal (Inara Tech), alongside a data analyst
+role at a savings cooperative, during a gap year. This page is what I built when a claim or a
+workflow annoyed me enough to not let it go.
 
 ## Projects
 
