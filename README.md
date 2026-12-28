@@ -1,28 +1,27 @@
 # Harshil Mohpal
 
-I run a profitable software agency out of Dhangadhi, a city in far-western Nepal that most of
-the industry has never built anything for. Inara Tech: 10 client engagements, Rs 243,000 in
-contracted work, 8 businesses across education, agriculture, construction, and trade, since
-2025. I do the whole thing myself: scope it, build it, ship it, stay on when something breaks.
+I write code to answer questions nobody's bothered benchmarking, and to fix integration
+problems I kept running into at my own company.
 
-Right now: a gap year before university. Same agency, a data analysis role at a local savings
-and credit cooperative, and the two projects below.
+Based in Dhangadhi, far-western Nepal. Co-run Inara Tech (real clients, real revenue) alongside
+a data analysis role and a gap year before university.
 
-## Building
+## Projects
 
-**[esewa-node](https://github.com/Harshil13-creator/esewa-node)** - typed Node client for
-eSewa, the payment gateway almost every Nepali fintech and e-commerce product runs on. Signature
-generation, payment forms, server-side verification, the three things most integrations get
-wrong copying from an old blog post.
+**[esewa-node](https://github.com/Harshil13-creator/esewa-node)** - I was copy-pasting the same
+eSewa signing logic between every client project at Inara Tech, so I pulled it into one typed
+library. Signature generation, payment forms, server-side verification, the three things
+everyone gets wrong lifting code from an old blog post.
 
 **[remittance-dependency-nepal](https://github.com/Harshil13-creator/remittance-dependency-nepal)** -
-pulled live World Bank data to check a claim everyone repeats but nobody actually benchmarks.
-Remittances are 32.3% of Nepal's GDP, 3-4x Philippines, Bangladesh, Sri Lanka, India. Modeled
-what a 25% drop in Gulf hiring would cost directly.
+"Nepal depends on remittances" gets repeated constantly, but nobody puts a number next to it
+that's actually compared to anything. So I pulled live World Bank data and checked: 32.3% of
+GDP, 3-4x Philippines, Bangladesh, Sri Lanka, and India. Then modeled what a Gulf labor
+slowdown would actually cost.
 
-## Background
+## Stack
 
-- Python, SQL, Excel for the data side; React, Next.js, Node for the build side
-- NEB Grade 12, Crescent City School. Prepping AP Statistics, AP Calculus BC, AP Computer Science A
+Python and SQL for data work, React/Next.js/Node for everything else. Currently prepping AP
+Statistics, AP Calculus BC, and AP Computer Science A.
 
 LinkedIn: _add link_ · Inara Tech: _add link_
