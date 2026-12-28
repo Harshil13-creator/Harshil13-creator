@@ -1,27 +1,27 @@
 # Harshil Mohpal
 
-I write code to answer questions nobody's bothered benchmarking, and to fix integration
-problems I kept running into at my own company.
+Two projects below have nothing in common except the same complaint: somebody said something
+confidently and nobody checked the math. "Nepal depends on remittances," sure, but compared to
+what? Turns out 32.3% of GDP, 3-4x Bangladesh or India, and almost nobody citing that number
+has actually run a Gulf-slowdown scenario against it. "Just copy the eSewa integration from
+that one blog post," sure, until you hit the three signature bugs everyone hits, because
+nobody had written a typed library that just handles it properly.
 
-Based in Dhangadhi, far-western Nepal. Co-run Inara Tech (real clients, real revenue) alongside
-a data analysis role and a gap year before university.
+I run a 3-person software agency in far-western Nepal (Inara Tech) between an actual gap year
+and a data analyst role at a savings cooperative. This page is the stuff I built when a claim
+or a workflow annoyed me enough to not let it go.
 
 ## Projects
 
-**[esewa-node](https://github.com/Harshil13-creator/esewa-node)** - I was copy-pasting the same
-eSewa signing logic between every client project at Inara Tech, so I pulled it into one typed
-library. Signature generation, payment forms, server-side verification, the three things
-everyone gets wrong lifting code from an old blog post.
+**[esewa-node](https://github.com/Harshil13-creator/esewa-node)** - typed Node client for
+eSewa, the payment gateway almost every Nepali fintech and e-commerce product runs on.
+Signature generation, payment forms, server-side verification.
 
 **[remittance-dependency-nepal](https://github.com/Harshil13-creator/remittance-dependency-nepal)** -
-"Nepal depends on remittances" gets repeated constantly, but nobody puts a number next to it
-that's actually compared to anything. So I pulled live World Bank data and checked: 32.3% of
-GDP, 3-4x Philippines, Bangladesh, Sri Lanka, and India. Then modeled what a Gulf labor
-slowdown would actually cost.
+live World Bank data comparing Nepal's remittance dependency against Philippines, Bangladesh,
+Sri Lanka, and India, with a scenario model for what a Gulf labor slowdown would cost.
 
 ## Stack
 
 Python and SQL for data work, React/Next.js/Node for everything else. Currently prepping AP
 Statistics, AP Calculus BC, and AP Computer Science A.
-
-LinkedIn: _add link_ · Inara Tech: _add link_
