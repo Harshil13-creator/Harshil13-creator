@@ -1,35 +1,35 @@
 # Harshil Mohpal
 
-Three projects below, same complaint: somebody said something confidently and nobody checked
-it. "Go digital, grow your business." That's every web agency's pitch, mine included, and
-nobody backs it up with local evidence, so I'm collecting it myself, door to door. "Nepal
-depends on remittances." Compared to what? 32.3% of GDP, 3-4x Bangladesh or India, and nobody
-citing that number had run a Gulf-slowdown scenario against it. "Just copy the eSewa
-integration from a blog post." Until you hit the same three signature failures every
-unofficial client hits, because nobody had bothered to write one that's actually typed and
-tested.
-
-I run a 3-person software agency in far-western Nepal (Inara Tech), alongside a data analyst
-role at a savings cooperative, during a gap year. This page is what I built when a claim or a
-workflow annoyed me enough to not let it go.
+I run Inara Tech, a three-person software agency in far-western Nepal, and
+work as a data analyst at a savings cooperative. Here's what I'm building on
+the side during my gap year.
 
 ## Projects
 
-**[sme-digitization-index](https://github.com/Harshil13-creator/sme-digitization-index)** -
-in progress. Surveying 40-80 small businesses in Dhangadhi and Sudurpashchim, most of them
-through relationships Inara Tech already has, to test whether digitization actually correlates
-with revenue growth. Survey instrument and scoring pipeline are built, real responses aren't
-collected yet, and nothing here gets reported as a finding until they are.
+**[esewa-node](https://github.com/Harshil13-creator/esewa-node)** — a
+TypeScript client for eSewa ePay v2. Built it because I was copy-pasting the
+same signing/verification code across client projects at Inara Tech. Handles
+amounts in integer paisa so nothing drifts from floating point, checks
+transaction status server-side instead of trusting the redirect. Sandbox
+checkout example included; haven't run a real merchant transaction through it
+yet.
 
-**[esewa-node](https://github.com/Harshil13-creator/esewa-node)** - typed Node client for
-eSewa, the payment gateway almost every Nepali fintech and e-commerce product runs on.
-Signature generation, payment forms, server-side verification.
+**[SME Digitization Index](https://github.com/Harshil13-creator/sme-digitization-index)** —
+a survey measuring whether digital adoption actually correlates with revenue
+growth for small businesses here, instead of just assuming it (which is
+basically my own sales pitch). Questionnaire and the full analysis pipeline
+are done and tested. No real responses collected yet, so no findings either —
+that's still ahead.
 
-**[remittance-dependency-nepal](https://github.com/Harshil13-creator/remittance-dependency-nepal)** -
-live World Bank data comparing Nepal's remittance dependency against Philippines, Bangladesh,
-Sri Lanka, and India, with a scenario model for what a Gulf labor slowdown would cost.
+**[Remittance dependence in Nepal](https://github.com/Harshil13-creator/remittance-dependency-nepal)** —
+pulled World Bank data to see how Nepal's remittance dependence actually
+stacks up against Bangladesh, India, the Philippines, and Sri Lanka. Nepal
+comes out around 32% of GDP, well above the others. Built a small dashboard
+for exploring the numbers and a "what if it dropped" scenario.
 
 ## Stack
 
-Python and SQL for data work, React/Next.js/Node for everything else. 
-(https://www.linkedin.com/in/harshil-mohpal-a7a100413/)
+Python and SQL for the data work, React/Next.js/Node for the web stuff.
+Currently working through AP Statistics, AP Calc BC, and AP CS A.
+
+[LinkedIn](https://www.linkedin.com/in/harshil-mohpal-a7a100413/)
