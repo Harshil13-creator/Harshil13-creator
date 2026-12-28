@@ -31,7 +31,5 @@ Sri Lanka, and India, with a scenario model for what a Gulf labor slowdown would
 
 ## Stack
 
-Python and SQL for data work, React/Next.js/Node for everything else. Currently prepping AP
-Statistics, AP Calculus BC, and AP Computer Science A.
-
-[LinkedIn](https://www.linkedin.com/in/harshil-mohpal-a7a100413/)
+Python and SQL for data work, React/Next.js/Node for everything else. 
+(https://www.linkedin.com/in/harshil-mohpal-a7a100413/)
